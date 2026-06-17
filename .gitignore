@@ -1,0 +1,25 @@
+# 编译缓存
+__pycache__/
+*.pyc
+
+# 安装包/二进制
+*.exe
+*.rar
+*.zip
+
+# OpenClaw 多 Agent 存档（大量文件，非核心）
+agency-agents/
+
+# 数据目录（太大，单独管理）
+data/
+
+# 存档
+_archive/
+
+# IDE
+.vscode/
+.idea/
+
+# 环境
+.env
+*.log
